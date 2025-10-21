@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CRUD\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\usuarios\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\views\\usuarios\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\usuarios\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\views\\usuarios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\views\\usuarios\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|d:\\crud\\webapplication3\\webapplication3\\webapplication3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D4FFEBF-EB71-4D9C-B106-4C8BFA8216DC}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\webapplication3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:58:18.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Usuarios\\Create.cshtml",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Create.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Usuarios\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T16:57:43.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Usuarios\\Details.cshtml",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Details.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Usuarios\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T16:57:33.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\Views\\Usuarios\\Edit.cshtml",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Views\\Usuarios\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication3\\Views\\Usuarios\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T16:56:45.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:56:01.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controllers\\UsuariosController.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "WebApplication3\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:43:17.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebApplication3.csproj",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\WebApplication3.csproj",
+              "RelativeDocumentMoniker": "WebApplication3\\WebApplication3.csproj",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\WebApplication3.csproj",
+              "RelativeToolTip": "WebApplication3\\WebApplication3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T16:41:29.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Program.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeToolTip": "WebApplication3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:41:09.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\AppDbContext.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:40:48.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\Usuario.cs",
+              "ToolTip": "D:\\CRUD\\WebApplication3\\WebApplication3\\Models\\Usuario.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:40:13.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
